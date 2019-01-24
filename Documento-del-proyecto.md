@@ -1,11 +1,28 @@
-### ENTORNO DE DESARROLLO
+## ÍNDICE
+**1.** INFORMACIÓN DEL GRUPO
+
+**2.** INTRODUCCIÓN
+
+**3.** ENTORNO DE DESARROLLO
+
+**4.** PRIMEROS PASOS
+
+**5.** PLANIFICACIÓN DEL PROYECTO
+
+**6.** CAMBIOS REALIZADOS
+
+**7.** HERRAMIENTAS PARA LA GESTIÓN
+
+## 1.INFORMACIÓN DEL GRUPO
+## 2.INTRODUCCIÓN 
+## 3.ENTORNO DE DESARROLLO
 Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han instalado las distintas herramientas necesarias:
 *  Python3   
 *  Pycharm v2018.3.3 como IDE(https://www.jetbrains.com/pycharm/download/#section=windows)
 *  PostgreSQL, para instalarla seguir los pasos de las presentaciones proporcionadas por la asignatura.
 *  Git (https://git-scm.com/book/es/v1/Empezando-Instalando-Git)
 
-### PRIMEROS PASOS
+## 4.PRIMEROS PASOS
 1.  Configurar el archivo "local_settings.py" donde se configura las rutas de las apps.
 2. Instalar dependencias. Estando en la carpeta raíz del proyecto ejecutar:
 
@@ -24,3 +41,10 @@ Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han ins
     `./manage.py runserver`
     `python3 manage.py runserver`
 
+## 5. PLANIFICACIÓN DEL PROYECTO
+## 6. CAMBIOS REALIZADOS
+## 7. HERRAMIENTAS PARA LA GESTIÓN
+* Gestión de incidencias --> Github  (https://github.com/marjimveg1/decideM4/issues)
+* Gestión de equipos --> Github (https://github.com/marjimveg1/decideM4/projects/1)
+* Gestión de código --> Github 
+* Gestión de despliegue --> Heroku
