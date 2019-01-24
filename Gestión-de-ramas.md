@@ -1,0 +1,1 @@
+Se va a exponer como se realizará la gestión de ramas internamente.
