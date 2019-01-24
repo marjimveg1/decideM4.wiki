@@ -1,0 +1,30 @@
+### ENTORNO DE DESARROLLO
+Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han instalado las distintas herramientas necesarias:
+*  Python3   
+*  Pycharm v2018.3.3 como IDE(https://www.jetbrains.com/pycharm/download/#section=windows)
+*  PostgreSQL, para instalarla seguir los pasos de las presentaciones proporcionadas por la asignatura.
+*  Git (https://git-scm.com/book/es/v1/Empezando-Instalando-Git)
+
+### PRIMEROS PASOS
+1.  Configurar el archivo "local_settings.py" donde se configura las rutas de las apps.
+2. Instalar dependencias. Estando en la carpeta raíz del proyecto ejecutar:
+
+***
+	 pip3 install -r requirements.txt
+
+3. Dentro del directorio decide para realizar las migraciones ejecutar (una de las dos opciones):
+
+***
+    ./manage.py migrate
+    python3 manage.py migrate
+4. Para crear super usuario ejecutar(uno de las dos opciones) y introducir los datos que nos piden:
+
+***
+    ./manage.py createsuperuser
+    python3 manage.py createsuperuser
+5. Por último ejecutamos el servidor:
+
+***
+    ./manage.py runserver
+    python3 manage.py runserver
+
