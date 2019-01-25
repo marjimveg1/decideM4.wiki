@@ -14,6 +14,11 @@
 **7.** HERRAMIENTAS PARA LA GESTIÓN
 
 ## 1.INFORMACIÓN DEL GRUPO
+### Grupo: 1
+### Id: 130
+### Miembros:
+* García Gallego, Julia
+* Jiménez Vega, María
 ## 2.INTRODUCCIÓN 
 ## 3.ENTORNO DE DESARROLLO
 Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han instalado las distintas herramientas necesarias:
