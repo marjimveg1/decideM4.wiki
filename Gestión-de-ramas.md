@@ -1,6 +1,6 @@
 Se va a exponer como se realizará la gestión de ramas internamente.
 
-Se creará una rama por cada incidencia  `$ git checkout -b "miembroDelEquipo"` , además, si más de una persona está encargado de una misma incidencia se crearan ramas distintas con el nombre de la incidencia más el nombre del usuario encargado de dicha incidencia `$ git checkout -b "nombreIncidencia_nombreUsuario"`. De manera que cuando alguno haya terminado realizará **commit** a su rama y posteriormente **merge** a la rama de la incidencia.
+Debido a que es poco tiempo el que hay para realizar el Milestone se ha decidido crear una rama por cada miembro del equipo, esto se realizada a traves del siguiente comando en git  `$ git checkout -b "miembroDelEquipo"`. De manera que cuando alguno haya terminado realizará **commit** a su rama y posteriormente **merge** a la rama master.
 
 ## Comandos básicos para la gestión de ramas
 Ver las ramas que hay en un repositorio
