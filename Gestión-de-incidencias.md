@@ -1,4 +1,4 @@
-En el caso de que durante el desarrollo del proyecto se produzca algún problema, fallo o duda se recurrirá al apartado _Issues _ (https://github.com/marjimveg1/decideM4/issues) que proporciona Github.
+En el caso de que durante el desarrollo del proyecto se produzca algún problema, fallo o duda se recurrirá al apartado _Issues_ (https://github.com/marjimveg1/decideM4/issues) que proporciona Github.
 El creador debe proporcionar:
 * **Título** claro y conciso que lleve al otro miembro a entender claramente lo que ocurre.
 * **Descripción** en la que proporcionará detalles de lo ocurrido y debe describir las siguientes preguntas:
