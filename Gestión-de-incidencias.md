@@ -8,7 +8,7 @@ El creador debe proporcionar:
     * Salida
     * Versión/rama
 * **Assigness** responsable/s, persona que reporta el error
-* **Labels** _bug _y rango de prioridad (alta, baja, neutral)
+* **Labels** _bug_ y rango de prioridad (alta, baja, neutral)
 * **Projects** Decide_m4
 * **Milestone** M4
 
