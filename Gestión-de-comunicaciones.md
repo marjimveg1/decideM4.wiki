@@ -1,0 +1,1 @@
+Aquí procederemos a explicar la metodología de gestión de las comunicaciones que llevaremos a cabo en este proyecto
