@@ -20,6 +20,17 @@
 * García Gallego, Julia
 * Jiménez Vega, María
 ## 2.INTRODUCCIÓN 
+En este proyecto se va a implementar una interfaz de visualización de resultados única y original partiendo del proyecto base Decide de wadobo. Este proyecto es un gran reto debido a que contamos con menos de una semana para implementar las funcionalidades acordadas, además de implementar pruebas, automatizarlas, desplegar y automatizar dicho despliegue. 
+
+Hemos decidido este subsistema porque para que una aplicación sea llamativa al usuario es primordial que cuente con una interfaz de usuario fácil, intuitiva, accesible y original, que la diferencie de cualquier otra aplicación similar.
+
+### Mejoras que se van a implementar
+* Interfaz de usuario del subsistema
+    * Página principal
+    * Visualizar todos los resultados
+    * Visualizar un resultado
+    * Filtrar resultados
+
 ## 3.ENTORNO DE DESARROLLO
 Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han instalado las distintas herramientas necesarias:
 *  Python3   
