@@ -12,5 +12,5 @@ El creador debe proporcionar:
 * **Projects** Decide_m4
 * **Milestone** M4
 
-Una vez resuelta la issue debe ser cerrada.
+Una vez resuelta la issue debe ser cerrada por cualquiera de los assigness.
 
