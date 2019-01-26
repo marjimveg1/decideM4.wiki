@@ -27,4 +27,9 @@ Ver el estado de la rama en la que nos encontramos (ver si hay conflictos)
 
 `$ git status`
 
+## Pasos a seguir para subir a la rama máster el código
+Con ayuda de los comandos básicos expuestos en el punto anterior vamos a proceder a mostrar el orden de los pasos a seguir desde que se escribe el código hasta que éste es guardado en la rama máster.
+
+
+
 
