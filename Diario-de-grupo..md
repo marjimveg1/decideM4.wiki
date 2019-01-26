@@ -9,5 +9,7 @@ Empezamos a planificar el milestone4 creando documentación en la wiki y realiza
 
 ## 26/01/2019
 Se ha completado la implementación de la issue #3 "Implementación de la visualización del menú principal de las votaciones." 
-Se abre una nueva issue #4 "Implementación listar los resultados de todas las votaciones." y procedemos a realizar dicha funcionalidad con el fin de facilitar al usuario la visualización de los resultados de todas las votaciones finalizadas conociéndoselos todos en una misma vista
+Se abre una nueva issue #4 "Implementación listar los resultados de todas las votaciones." y procedemos a realizar dicha funcionalidad con el fin de facilitar al usuario la visualización de los resultados de todas las votaciones finalizadas conociéndoselos todos en una misma vista.
+Se han añadido tres nuevas funcionalidades reflejadas en distintas issues, #5 "Implementación mostrar una votación", #6 "Implementar bootstrap a todo el sistema" y #7 "Implementar un dashboard" dónde se muestren distintos datos estadísticos.
+Estas tres nuevas funcionalidades están en un estado avanzado pero aún se están ultimando detalles que se esperan acabar a lo largo del día de mañana.
 
