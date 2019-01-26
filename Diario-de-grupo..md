@@ -1,6 +1,12 @@
 Este será el diario que nos acompañará durante la siguiente semana. Aquí apuntaremos todas las tareas que vayamos realizando cada día así como las horas que hemos empleado en ellas. 
 
 ## 24/01/2019
-Se le ha realizado una propuesta de funcionalidad al profesor
+Se le ha realizado una propuesta de funcionalidad al profesor, en concreto se ha propuesto cambiar el subsistema al módulo de visualización ya que somos dos integrantes en el grupo y el plazo para entregar ese m4 es de una semana.
+
+## 25/01/2019
+La propuesta ha sido aceptada por parte del profesor.
+Empezamos a planificar el milestone4 creando documentación en la wiki y realizando una planificación para que todo el contenido esté hecho en el plazo acordado.
+
+## 26/01/2019
 
 
