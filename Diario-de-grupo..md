@@ -8,5 +8,6 @@ La propuesta ha sido aceptada por parte del profesor.
 Empezamos a planificar el milestone4 creando documentación en la wiki y realizando una planificación para que todo el contenido esté hecho en el plazo acordado.
 
 ## 26/01/2019
-
+Se ha completado la implementación de la issue #3 "Implementación de la visualización del menú principal de las votaciones." 
+Se abre una nueva issue #4 "Implementación listar los resultados de todas las votaciones." y procedemos a realizar dicha funcionalidad con el fin de facilitar al usuario la visualización de los resultados de todas las votaciones finalizadas conociéndoselos todos en una misma vista
 
