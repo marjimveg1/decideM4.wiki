@@ -20,6 +20,7 @@
 **5.** ENTORNO DE DESARROLLO
 
 **6.** GESTIÓN DE INCIDENCIAS
+[Enlace a la gestión de incidencias](https://github.com/marjimveg1/decideM4/wiki/Gesti%C3%B3n-de-incidencias)
 
 **7.** GESTIÓN DE LA DEPURACIÓN
 
