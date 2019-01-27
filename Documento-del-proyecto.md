@@ -11,20 +11,37 @@
 ## ÍNDICE
 **1.** RESUMEN
 
-**2.** INTRODUCCIÓN
+**2.** INTRODUCCIÓN Y CONTEXTO
 
-**3.** ENTORNO DE DESARROLLO
+**3.** DESCRIPCIÓN DEL SISTEMA
 
-**4.** PRIMEROS PASOS
+**4.** PLANIFICACIÓN DEL PROYECTO
 
-**5.** PLANIFICACIÓN DEL PROYECTO
+**5.** ENTORNO DE DESARROLLO
 
-**6.** CAMBIOS REALIZADOS
+**6.** GESTIÓN DE INCIDENCIAS
 
-**7.** HERRAMIENTAS PARA LA GESTIÓN
+**7.** GESTIÓN DE LA DEPURACIÓN
+
+**8.** GESTIÓN DEL CÓDIGO FUENTE
+
+**9.** GESTIÓN DE LA CONSTRUCCIÓN E INTREGRACIÓN CONTINUA
+
+**10.** GESTIÓN DE LAS LIBERACIONES, DESPLIEGUE Y ENTREGAS
+
+**11.** MAPA DE HERRAMIENTAS
+
+**12.** EJERCICIO DE PROPUESTA DE CAMBIO
+
+**13.** CONCLUSIÓN Y TRABAJO FUTURO
+
+**.** PRIMEROS PASOS
+
+**.** CAMBIOS REALIZADOS
+
 
 ## 1.RESUMEN
-## 2.INTRODUCCIÓN 
+## 2.INTRODUCCIÓN Y CONTEXTO
 En este proyecto se va a implementar una interfaz de visualización de resultados única y original partiendo del proyecto base Decide de wadobo. Este proyecto es un gran reto debido a que contamos con menos de una semana para implementar las funcionalidades acordadas, además de implementar pruebas, automatizarlas, desplegar y automatizar dicho despliegue. 
 
 Hemos decidido este subsistema porque para que una aplicación sea llamativa al usuario es primordial que cuente con una interfaz de usuario fácil, intuitiva, accesible y original, que la diferencie de cualquier otra aplicación similar.
@@ -35,8 +52,11 @@ Hemos decidido este subsistema porque para que una aplicación sea llamativa al 
     * Visualizar todos los resultados
     * Visualizar un resultado
     * Filtrar resultados
+## 3.DESCRIPCION DEL SISTEMA
 
-## 3.ENTORNO DE DESARROLLO
+## 4. PLANIFICACIÓN DEL PROYECTO
+
+## 5.ENTORNO DE DESARROLLO
 Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han instalado las distintas herramientas necesarias:
 *  Python3   
 *  Pycharm v2018.3.3 como IDE(https://www.jetbrains.com/pycharm/download/#section=windows)
@@ -62,9 +82,9 @@ Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han ins
     `./manage.py runserver`
     `python3 manage.py runserver`
 
-## 5. PLANIFICACIÓN DEL PROYECTO
 ## 6. CAMBIOS REALIZADOS
-## 7. HERRAMIENTAS PARA LA GESTIÓN
+
+## 10.  MAPA DE HERRAMIENTAS
 * Gestión de incidencias --> Github  (https://github.com/marjimveg1/decideM4/issues)
 * Gestión de equipos --> Github (https://github.com/marjimveg1/decideM4/projects/1)
 * Gestión de código --> Github 
