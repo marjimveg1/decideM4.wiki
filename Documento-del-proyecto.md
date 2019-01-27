@@ -69,7 +69,18 @@ Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han ins
       3. A través de la consola de comandos acceder hasta la carpeta bin del archivo descomprimido
       4. Ejecutar `./pycharm.sh`
 *  PostgreSQL, para instalarla seguir los pasos de las presentaciones proporcionadas por la asignatura.
+
+`sudo su - postgres`
+
+`psql -c "createuserdecide with password'decide'"psql-c "`
+
+`create database decide owner decide"`
 *  Git (https://git-scm.com/book/es/v1/Empezando-Instalando-Git)
+      1. `sudo apt-get update`
+      2. `sudo apt-get install git`
+      3. Crear cuenta en o en si ya tenemos acceder
+            * git config --global user.name "user_name"
+            * git config --global user.email email@domain.com      
 
 ## 6. GESTIÓN DE INCIDENCIAS
 [Enlace a la gestión de incidencias](https://github.com/marjimveg1/decideM4/wiki/Gesti%C3%B3n-de-incidencias)
