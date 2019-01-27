@@ -70,11 +70,11 @@ Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han ins
       4. Ejecutar `./pycharm.sh`
 *  PostgreSQL, para instalarla seguir los pasos de las presentaciones proporcionadas por la asignatura.
 
-`sudo su - postgres`
+      1.`sudo su - postgres`
 
-`psql -c "createuserdecide with password'decide'"psql-c "`
+      2.`psql -c "createuserdecide with password'decide'"psql-c "`
 
-`create database decide owner decide"`
+      3.`create database decide owner decide"`
 *  Git (https://git-scm.com/book/es/v1/Empezando-Instalando-Git)
       1. `sudo apt-get update`
       2. `sudo apt-get install git`
