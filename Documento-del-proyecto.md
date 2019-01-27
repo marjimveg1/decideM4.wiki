@@ -1,5 +1,12 @@
+## INFORMACIÓN DEL GRUPO
+### Grupo: 1
+### Id: 130
+### Miembros:
+* García Gallego, Julia
+* Jiménez Vega, María
+
 ## ÍNDICE
-**1.** INFORMACIÓN DEL GRUPO
+**1.** RESUMEN
 
 **2.** INTRODUCCIÓN
 
@@ -13,12 +20,7 @@
 
 **7.** HERRAMIENTAS PARA LA GESTIÓN
 
-## 1.INFORMACIÓN DEL GRUPO
-### Grupo: 1
-### Id: 130
-### Miembros:
-* García Gallego, Julia
-* Jiménez Vega, María
+## 1.RESUMEN
 ## 2.INTRODUCCIÓN 
 En este proyecto se va a implementar una interfaz de visualización de resultados única y original partiendo del proyecto base Decide de wadobo. Este proyecto es un gran reto debido a que contamos con menos de una semana para implementar las funcionalidades acordadas, además de implementar pruebas, automatizarlas, desplegar y automatizar dicho despliegue. 
 
