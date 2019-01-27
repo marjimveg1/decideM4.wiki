@@ -2,8 +2,11 @@
 ### Grupo: 1
 ### Id: 130
 ### Miembros:
-* García Gallego, Julia
-* Jiménez Vega, María
+*  [Jiménez Vega María](https://github.com/marjimveg1): 5
+* [García Gallego Julia](https://github.com/julgargal): 5
+
+### Enlace de interés:
+*  [Repositorio de código](https://github.com/marjimveg1/decideM4)
 
 ## ÍNDICE
 **1.** RESUMEN
