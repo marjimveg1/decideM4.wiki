@@ -60,8 +60,14 @@ Hemos decidido este subsistema porque para que una aplicación sea llamativa al 
 
 ## 5.ENTORNO DE DESARROLLO
 Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han instalado las distintas herramientas necesarias:
-*  Python3   
-*  Pycharm v2018.3.3 como IDE(https://www.jetbrains.com/pycharm/download/#section=windows)
+*   Python3  
+`sudo apt install python3 `
+
+*  Pycharm v2018.3.3 como IDE
+      1. Descargar el paquete de https://www.jetbrains.com/pycharm/download/#section=windows
+      2. Descomprimirlo
+      3. A través de la consola de comandos acceder hasta la carpeta bin del archivo descomprimido
+      4. Ejecutar `./pycharm.sh`
 *  PostgreSQL, para instalarla seguir los pasos de las presentaciones proporcionadas por la asignatura.
 *  Git (https://git-scm.com/book/es/v1/Empezando-Instalando-Git)
 
