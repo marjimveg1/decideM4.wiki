@@ -20,7 +20,6 @@
 **5.** ENTORNO DE DESARROLLO
 
 **6.** GESTIÓN DE INCIDENCIAS
-[Enlace a la gestión de incidencias](https://github.com/marjimveg1/decideM4/wiki/Gesti%C3%B3n-de-incidencias)
 
 **7.** GESTIÓN DE LA DEPURACIÓN
 
@@ -63,6 +62,10 @@ Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han ins
 *  Pycharm v2018.3.3 como IDE(https://www.jetbrains.com/pycharm/download/#section=windows)
 *  PostgreSQL, para instalarla seguir los pasos de las presentaciones proporcionadas por la asignatura.
 *  Git (https://git-scm.com/book/es/v1/Empezando-Instalando-Git)
+
+##6. GESTIÓN DE INCIDENCIAS
+[Enlace a la gestión de incidencias](https://github.com/marjimveg1/decideM4/wiki/Gesti%C3%B3n-de-incidencias)
+
 
 ## 4.PRIMEROS PASOS
 1.  Configurar el archivo "local_settings.py" donde se configura las rutas de las apps.
