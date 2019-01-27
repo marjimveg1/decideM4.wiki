@@ -63,7 +63,7 @@ Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han ins
 *  PostgreSQL, para instalarla seguir los pasos de las presentaciones proporcionadas por la asignatura.
 *  Git (https://git-scm.com/book/es/v1/Empezando-Instalando-Git)
 
-##6. GESTIÓN DE INCIDENCIAS
+## 6. GESTIÓN DE INCIDENCIAS
 [Enlace a la gestión de incidencias](https://github.com/marjimveg1/decideM4/wiki/Gesti%C3%B3n-de-incidencias)
 
 
