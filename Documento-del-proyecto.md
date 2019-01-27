@@ -41,6 +41,8 @@
 
 
 ## 1.RESUMEN
+En este documento se van a exponer todos los aspectos sobre los que ha trabajado el equipo, así como información básica necesaria y algún manual para ayudar a entenderlos.
+
 ## 2.INTRODUCCIÓN Y CONTEXTO
 En este proyecto se va a implementar una interfaz de visualización de resultados única y original partiendo del proyecto base Decide de wadobo. Este proyecto es un gran reto debido a que contamos con menos de una semana para implementar las funcionalidades acordadas, además de implementar pruebas, automatizarlas, desplegar y automatizar dicho despliegue. 
 
