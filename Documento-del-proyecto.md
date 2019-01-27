@@ -86,6 +86,7 @@ Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han ins
 [Enlace a la gestión de incidencias](https://github.com/marjimveg1/decideM4/wiki/Gesti%C3%B3n-de-incidencias)
 
 
+## 7. GESTIÓN DE LA DEPURACIÓN
 ## 8. GESTIÓN DEL CÓDIGO FUENTE
 [Enlace a la gestión de código](https://github.com/marjimveg1/decideM4/wiki/Gesti%C3%B3n-de-c%C3%B3digo)
 
