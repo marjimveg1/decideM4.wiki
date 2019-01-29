@@ -13,3 +13,8 @@ Se abre una nueva issue #4 "Implementación listar los resultados de todas las v
 Se han añadido tres nuevas funcionalidades reflejadas en distintas issues, #5 "Implementación mostrar una votación", #6 "Implementar bootstrap a todo el sistema" y #7 "Implementar un dashboard" dónde se muestren distintos datos estadísticos.
 Estas tres nuevas funcionalidades están en un estado avanzado pero aún se están ultimando detalles que se esperan acabar a lo largo del día de mañana.
 
+## 27/01/2019
+Se ha editado boostrap y se ha incorporado unas plantillas diferentes a las que estaban, se le ha añadido un estilo diferente a lo común, además es más complejo.
+Se ha configurado travis y se ha creado un test para poder realizar la integración continua.
+Se ha creado un método que unifique la extracción y calculo de los datos estadísticos para simplificar código y resulte más fácil poder testearlos.
+
