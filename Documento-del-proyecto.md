@@ -7,6 +7,7 @@
 
 ### Enlace de interés:
 *  [Repositorio de código](https://github.com/marjimveg1/decideM4)
+*  [Sistema desplegado en Heroku](https://decidejulmar2.herokuapp.com/visualizer/sobreNosotros/)
 
 ## ÍNDICE
 **1.** RESUMEN
