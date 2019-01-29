@@ -45,6 +45,29 @@
 En este documento se van a exponer todos los aspectos sobre los que ha trabajado el equipo, así como información básica necesaria y algún manual para ayudar a entenderlos.
 
 ## 2.INTRODUCCIÓN Y CONTEXTO
+En primer lugar hay que:
+1. Realizar un fork del repositorio de decide (https://github.com/EGCETSII/decide) y clonarlo. 
+1.  Configurar el archivo "local_settings.py" donde se configura las rutas de las apps.
+2. Instalar dependencias. Estando en la carpeta raíz del proyecto ejecutar:
+
+	` pip3 install -r requirements.txt`
+
+3. Dentro del directorio decide para realizar las migraciones ejecutar (una de las dos opciones):
+
+   ` ./manage.py migrate`
+    `python3 manage.py migrate`
+4. Para crear super usuario ejecutar(uno de las dos opciones) e introducir los datos que nos piden:
+
+    `./manage.py createsuperuser`
+    `python3 manage.py createsuperuser`
+5. Por último ejecutamos el servidor:
+
+    `./manage.py runserver`
+    `python3 manage.py runserver`
+
+
+
+
 
 ## 3.DESCRIPCION DEL SISTEMA
 En este proyecto se va a implementar una interfaz de visualización de resultados única y original partiendo del proyecto base Decide de wadobo. Este proyecto es un gran reto debido a que contamos con menos de una semana para implementar las funcionalidades acordadas, además de implementar pruebas, automatizarlas, desplegar y automatizar dicho despliegue. 
@@ -103,25 +126,5 @@ Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han ins
 ## 12. EJERCICIO DE PROPUESTA DE CAMBIO
 
 ## 13. CONCLUSIÓN Y TRABAJO FUTURO
-
-## 14.PRIMEROS PASOS
-1.  Configurar el archivo "local_settings.py" donde se configura las rutas de las apps.
-2. Instalar dependencias. Estando en la carpeta raíz del proyecto ejecutar:
-
-	` pip3 install -r requirements.txt`
-
-3. Dentro del directorio decide para realizar las migraciones ejecutar (una de las dos opciones):
-
-   ` ./manage.py migrate`
-    `python3 manage.py migrate`
-4. Para crear super usuario ejecutar(uno de las dos opciones) e introducir los datos que nos piden:
-
-    `./manage.py createsuperuser`
-    `python3 manage.py createsuperuser`
-5. Por último ejecutamos el servidor:
-
-    `./manage.py runserver`
-    `python3 manage.py runserver`
-
 
 
