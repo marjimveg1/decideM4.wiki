@@ -17,4 +17,10 @@ Estas tres nuevas funcionalidades están en un estado avanzado pero aún se est�
 Se ha editado boostrap y se ha incorporado unas plantillas diferentes a las que estaban, se le ha añadido un estilo diferente a lo común, además es más complejo.
 Se ha configurado travis y se ha creado un test para poder realizar la integración continua.
 Se ha creado un método que unifique la extracción y calculo de los datos estadísticos para simplificar código y resulte más fácil poder testearlos.
+Se ha subido la segunda versión del proyecto v2.0.0-2019 https://github.com/marjimveg1/decideM4/releases/tag/v2.0.0-2019
+
+## 27/01/2019
+Se ha realizado un primer despliegue en heroku.
+Se ha terminado de implementar los métodos estadísticos.
+Se han añadido más test y han sido ejecutados correctamente por travis.
 
