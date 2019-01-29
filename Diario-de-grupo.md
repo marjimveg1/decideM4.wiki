@@ -31,3 +31,7 @@ Se ha terminado de implementar los métodos estadísticos.
 
 Se han añadido más test y han sido ejecutados correctamente por travis.
 
+## 29/01/2019
+Se ha subido release "v3.0.0-2019" que ha sido ejecuta correctamente por travis (https://github.com/marjimveg1/decideM4/releases/tag/v3.0.0-2019)
+
+
