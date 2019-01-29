@@ -112,8 +112,19 @@ Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han ins
 
 ## 6. CAMBIOS REALIZADOS
 
-## 10.  MAPA DE HERRAMIENTAS
+## 9. GESTIÓN DE LA CONSTRUCCIÓN E INTREGRACIÓN CONTINUA
+## 10. GESTIÓN DE LAS LIBERACIONES, DESPLIEGUE Y ENTREGAS
+
+## 11.  MAPA DE HERRAMIENTAS
 * Gestión de incidencias --> Github  (https://github.com/marjimveg1/decideM4/issues)
 * Gestión de equipos --> Github (https://github.com/marjimveg1/decideM4/projects/1)
 * Gestión de código --> Github 
 * Gestión de despliegue --> Heroku
+
+
+
+
+
+## 12. EJERCICIO DE PROPUESTA DE CAMBIO
+
+## 13. CONCLUSIÓN Y TRABAJO FUTURO
