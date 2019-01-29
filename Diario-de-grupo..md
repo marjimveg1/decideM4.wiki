@@ -24,7 +24,7 @@ Se ha creado un método que unifique la extracción y calculo de los datos estad
 
 Se ha subido la segunda versión del proyecto v2.0.0-2019 https://github.com/marjimveg1/decideM4/releases/tag/v2.0.0-2019
 
-## 27/01/2019
+## 28/01/2019
 Se ha realizado un primer despliegue en heroku.
 
 Se ha terminado de implementar los métodos estadísticos.
