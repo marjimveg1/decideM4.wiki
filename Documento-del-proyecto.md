@@ -36,10 +36,6 @@
 
 **13.** CONCLUSIÓN Y TRABAJO FUTURO
 
-**.** PRIMEROS PASOS
-
-**.** CAMBIOS REALIZADOS
-
 
 ## 1.RESUMEN
 En este documento se van a exponer todos los aspectos sobre los que ha trabajado el equipo, así como información básica necesaria y algún manual para ayudar a entenderlos.
