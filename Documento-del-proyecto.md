@@ -147,6 +147,93 @@ Para gestionar la integración continua hemos implementado Travis CI, añadiendo
 
 
 ## 12. EJERCICIO DE PROPUESTA DE CAMBIO
+Este ejercicio esta pensado para que se realice el proceso de cambio. Hemos elegido un cambio real que ha ocurrido durante el transcurso del desarrollo del proyecto.
+
+### Paso1: Crear incidencia
+Se debe crear una indicendia (**issue**) y completar los siguiente campos:
+* Assignes: Se le asigna al creador, a quien realice el seguimiento y a algún otro miembro si se encargará también de darle solución. En este caso a *marjimveg1 y a *julgargal
+* Labels: En este caso se le asigna bug
+* Projects: Decide_m4
+* Milestone : Milestone 4
+![](https://github.com/marjimveg1/decideM4/blob/master/Despliegue%20imagenes/propuesta%20de%20cambio%201.JPG)
+
+### Paso2: Aceptar la incidencia
+Para aceptar la incidencia hay que irse al [tablero](https://github.com/marjimveg1/decideM4/projects/1) y la tarjeta que corresponde con la issue creada pasarla de la columna **ToDo** a **InProgress**
+
+![](https://github.com/marjimveg1/decideM4/blob/master/Despliegue%20imagenes/propuesta%20de%20cambio%202.JPG)
+
+### Paso3: Implementar la solución
+Para implementar la solución habría que seguir una serie de pasos:
+
+1. Actualizar las ramas
+`git pull`
+
+2. Si estamos en la rama master cambiarnos a nuestra rama
+`git checkout marjimveg1`
+
+3. Mergea la rama master con nuestra rama
+`git merge master`
+
+4. Subir los cambios mergeados
+`git push`
+
+5. Repetir los pasos indicados en la issue (en caso de que nos lo hayan asignado y no hayamos visto antes dicho error) y recreamos el error
+
+6. Nos vamos al IDE 
+`cd Descargas/pycharm/bin/ ./pycharm.sy`
+
+7. Poner solución al error, en este caso se arregla cambiado al try/ catch, en el catch  `raise Http404` que es lo que lanza el error 404 por  `context = super().get_context_data(**kwargs)` para que muestre la vista de estadísticas sin errores, aunque no muestre datos. 
+
+### Paso4: Comprobar en local
+Ya que es un fallo que puede comprobarse en local facilmente se comprueba, suponiendo que no hay datos ya que lo hemos realizado antes.
+1. Ejecutamos el servidor `python3 manage.py runserver`
+
+2. Abrimos la url 127.0.0.1/visualizer/estadisticas
+
+3. Comprobamos que no salta error 404
+
+### Paso5: Subir los cambios a nuestra rama
+1. Añadimos el archivo para que pueda ser commiteado
+`git add "nombreArchivo"`
+
+2. Realizamos commit del cambio en el que le ponemos un nombre y mencionamos la issue a la que corresponde.
+`git commit -m "Corregida #13"`
+
+3. Realizamos push de los cambios
+`git push`
+
+### Paso6: TravisCI
+Ya que travis está automatizado para cada vez que se realiza un cambio en alguna de las ramas se ejecute y realice un build en caso que esté todo correcto. En la propia issue se puede ver como se ha realizado dicho commit y si ha pasado travis o no.
+
+### Paso7: Esperar que sea revisado
+Otro miembro del equipo debe revisar el cambio y dar el visto bueno para que sea mergeado a la rama master
+
+### Paso8: Mergear los cambios a la master
+Una vez que el miembro del equipo ha dado el visto bueno se llevan los cambios a la master
+1. Cambiamos a la rama master
+`git checkout master`
+
+2. Actualizamos la rama master
+`git pull`
+
+3. Mergeamos los cambios de marjimveg1 a master
+`git merge marjimveg1`
+
+4. Realizamos push
+`git push`
+
+### Paso9: Como se ha realizado otro push Travis vuelve a ejecutarse creando correctamente el build
+![](https://github.com/marjimveg1/decideM4/blob/master/Despliegue%20imagenes/buil%201.JPG)
+
+### Paso10:
+Cerrar la issue y automaticamente en el table del proyecto se mueve a la columna **Done**
+
+### Paso11: Crear realise
+En caso de considerarse un cambio importante y que se considere necesario se creará otra realise, en la que se seguirá la plantilla de versionado explicado en dicho apartado.
+
+### Paso12: Realizar despliegue
+Si se ha realizado otro realise se debería realizar otro despliegue siguiendo los pasos que se muestran en el apartado "Gestión de despliegue"
+
 
 ## 13. CONCLUSIÓN Y TRABAJO FUTURO
 
