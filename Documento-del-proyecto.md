@@ -124,37 +124,9 @@ Debido a que este proyecto ha sido propuesto y desarrollado únicamente para el 
 
 Para gestionar dicha construcción, como hemos puntualizado anteriormente, disponemos de varias ramas en las que trabajamos, cada uno de los integrantes de este proyecto cuenta con su rama personal, la cual es dennominada con el nombre de usuario del integrante, en la que va trabajando y desarrollando las diferentes funcionalidades que tiene que realizar. Después, y tras comprobar a través de Tavis CI que el cambio realizado en la rama es correcto y sin errores, se subiría a la rama máster haciendo en ésta "merge" de cualquiera de las ramas de los integrantes.
 
-Para gestionar la integración continua hemos implementado Travis CI, añadiendo en nuestro proyecto el fichero .travis.yml y siguiendo las instrucciones ofrecidas en la práctica 5 de la asignatura. 
- 
-`language: python `
+Para gestionar la integración continua hemos implementado Travis CI, añadiendo en nuestro proyecto el fichero [.travis.yml](https://github.com/marjimveg1/decideM4/blob/master/.travis.yml) y siguiendo las instrucciones ofrecidas en la [práctica 5] (https://1984.lsi.us.es/wiki-egc/index.php/Integraci%C3%B3n_continua_(con_Python)) de la asignatura.
 
-`python: `
-`- "3.6"`
 
-`services:`
-`- postgresql`
-
-`env: `
-`- DJANGO=2.0 DB=postgres`
-
-`global:`
-`- PGPORT=5432`
-
-`install: `
-`- pip3 install -r requirements.txt`
-
-`before_script:`
-`- cd decide`
-`- psql -c "create user decide with password 'decide'"`
-`- psql -c "create database decide owner decide"`
-`- python3 manage.py makemigrations`
-`- python3 manage.py migrate`
-
-`script: `
-`- python3 manage.py test `
-
-`addons:`
-`postgresql: '9.6'`
 ## 10. GESTIÓN DE LAS LIBERACIONES, DESPLIEGUE Y ENTREGAS
 
 ## 11.  MAPA DE HERRAMIENTAS
