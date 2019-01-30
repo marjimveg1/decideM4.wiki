@@ -7,7 +7,7 @@
 
 ### Enlace de interés:
 *  [Repositorio de código](https://github.com/marjimveg1/decideM4)
-*  [Sistema desplegado en Heroku](https://decidejulmar2.herokuapp.com/visualizer/sobreNosotros/)
+*  [Sistema desplegado en Heroku](https://decidejulmar5.herokuapp.com/visualizer/sobreNosotros/)
 
 ## ÍNDICE
 **1.** RESUMEN
@@ -126,7 +126,35 @@ Para gestionar dicha construcción, como hemos puntualizado anteriormente, dispo
 
 Para gestionar la integración continua hemos implementado Travis CI, añadiendo en nuestro proyecto el fichero .travis.yml y siguiendo las instrucciones ofrecidas en la práctica 5 de la asignatura. 
  
+`language: python `
 
+`python: `
+`- "3.6"`
+
+`services:`
+`- postgresql`
+
+`env: `
+`- DJANGO=2.0 DB=postgres`
+
+`global:`
+`- PGPORT=5432`
+
+`install: `
+`- pip3 install -r requirements.txt`
+
+`before_script:`
+`- cd decide`
+`- psql -c "create user decide with password 'decide'"`
+`- psql -c "create database decide owner decide"`
+`- python3 manage.py makemigrations`
+`- python3 manage.py migrate`
+
+`script: `
+`- python3 manage.py test `
+
+`addons:`
+`postgresql: '9.6'`
 ## 10. GESTIÓN DE LAS LIBERACIONES, DESPLIEGUE Y ENTREGAS
 
 ## 11.  MAPA DE HERRAMIENTAS
