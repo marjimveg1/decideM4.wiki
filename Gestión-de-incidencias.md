@@ -9,6 +9,7 @@ El creador debe proporcionar:
     * Versión/rama
 * **Assigness** responsable/s, persona que reporta el error
 * **Labels** 
+
       * Automatización
       *Bug
       *Documentación
