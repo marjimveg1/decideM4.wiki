@@ -9,6 +9,7 @@
 *  [Repositorio de código](https://github.com/marjimveg1/decideM4)
 *  [Sistema desplegado en Heroku](https://decidejulmar5.herokuapp.com/visualizer/sobreNosotros/)
 *  Url a opera: http://opera.eii.us.es/egc/public/grupo/ver/id/130
+*  [Presentación](https://github.com/marjimveg1/decideM4/blob/master/doc/Milestone%204.pdf)
 
 
 ***
