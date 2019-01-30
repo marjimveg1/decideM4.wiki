@@ -36,10 +36,15 @@ Se ha subido release "v3.0.0-2019" que ha sido ejecuta correctamente por travis 
 
 ## 30/01/2019
 Corregido el bug correspondiente a la issue #13.
+
 Subido release "v3.0.1-2019" que ha sido ejecuta correctamente por travis (https://github.com/marjimveg1/decideM4/releases/tag/v3.0.1-2019)
+
 Se ha iniciado la automatización de realises y despliegue #15
+
 Terminado la documentación del proyecto.
-Desplegada última versión en Heroku
+
+Desplegada última versión en Heroku (https://decidejulmar5.herokuapp.com/visualizer/sobreNosotros/)
+
 Entrega del proyecto M4
 
 
