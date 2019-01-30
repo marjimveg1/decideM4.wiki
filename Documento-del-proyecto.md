@@ -118,6 +118,13 @@ Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han ins
 ## 8. GESTIÓN DEL CÓDIGO FUENTE
 [Enlace a la gestión de código](https://github.com/marjimveg1/decideM4/wiki/Gesti%C3%B3n-de-c%C3%B3digo)
 ## 9. GESTIÓN DE LA CONSTRUCCIÓN E INTREGRACIÓN CONTINUA
+Debido a que este proyecto ha sido propuesto y desarrollado únicamente para el Milestone 4, nos hemos tenido que organizar para que diese tiempo a implementar todas las funcionalidades en el plazo de 6 días, es decir, este proyecto solo se constituye de una construcción aunque dentro de ella haya existido la integración continua. 
+
+Para gestionar dicha construcción, como hemos puntualizado anteriormente, disponemos de varias ramas en las que trabajamos, cada uno de los integrantes de este proyecto cuenta con su rama personal, la cual es dennominada con el nombre de usuario del integrante, en la que va trabajando y desarrollando las diferentes funcionalidades que tiene que realizar. Después, y tras comprobar a través de Tavis CI que el cambio realizado en la rama es correcto y sin errores, se subiría a la rama máster haciendo en ésta "merge" de cualquiera de las ramas de los integrantes.
+
+Para gestionar la integración continua hemos implementado Travis CI, añadiendo en nuestro proyecto el fichero .travis.yml y siguiendo las instrucciones ofrecidas en la práctica 5 de la asignatura. 
+ 
+
 ## 10. GESTIÓN DE LAS LIBERACIONES, DESPLIEGUE Y ENTREGAS
 
 ## 11.  MAPA DE HERRAMIENTAS
