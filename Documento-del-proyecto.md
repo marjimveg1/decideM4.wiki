@@ -38,7 +38,7 @@
 
 
 ## 1.RESUMEN
-En este documento se van a exponer todos los aspectos sobre los que ha trabajado el equipo, así como información básica necesaria y algún manual para ayudar a entenderlos.
+En este documento se van a exponer como hemos implementado el subsistema de visualización, todos los aspectos sobre los que ha trabajado el equipo, así como información básica necesaria y algún manual para ayudar a entenderlos.
 
 ## 2.INTRODUCCIÓN Y CONTEXTO
 Nos encontramos ante un proyecto para la asignatura de Evolución y Gestión de la configuración en el que se propone realizar cambios al sistema de voto electrónico [DECIDE](https://github.com/wadobo/decide). 
