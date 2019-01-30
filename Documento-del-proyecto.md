@@ -134,6 +134,7 @@ Para gestionar la integración continua hemos implementado Travis CI, añadiendo
 * Gestión de equipos --> Github (https://github.com/marjimveg1/decideM4/projects/1)
 * Gestión de código --> Github 
 * Gestión de despliegue --> Heroku
+* Gestión de la integración continua --> [TravisCI](https://travis-ci.com) 
 
 
 ## 12. EJERCICIO DE PROPUESTA DE CAMBIO
