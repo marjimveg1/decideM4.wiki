@@ -79,11 +79,11 @@ Hemos decidido este subsistema porque para que una aplicación sea llamativa al 
 ## 4. PLANIFICACIÓN DEL PROYECTO
 Para la planificación del proyecto hemos utilizado la issues donde se han decrito cada una de las tareas que hemos tenido que realizar. Además todos los commits relacionados con dichas issues se encuentran en la descripción de esta misma para que así pudiésemos ir viendo su evolución y revisándole el trabajo a la compañera para poder llegar a cerrar la issue por haber completado la tarea. Desde el primer momento teníamos una planificación concreta que hemos ido llevando a cabo progresivamente. 
 
-En primer lugar teníamos que realizar la implementación del subsistema, incluyendo aquí la Implementación de la visualización del menú principal de las votaciones, issue #3, la implementación listar los resultados de todas las votaciones, issue #4, implementación mostrar una votación, issue #5, implementar bootstrap, issue #6, implementar dashboard, issue #7, y calcular estadísticas en un método único, issue #10.
+En primer lugar teníamos que realizar la implementación del subsistema, incluyendo aquí la Implementación de la visualización del menú principal de las votaciones, [issue #3](https://github.com/marjimveg1/decideM4/issues/3) issue #3, la implementación listar los resultados de todas las votaciones, [issue #4](https://github.com/marjimveg1/decideM4/issues/4), implementación mostrar una votación, [issue #5](https://github.com/marjimveg1/decideM4/issues/5), implementar bootstrap, [issue #6](https://github.com/marjimveg1/decideM4/issues/6), implementar dashboard, [issue #7](https://github.com/marjimveg1/decideM4/issues/7), y calcular estadísticas en un método único, [issue #10](https://github.com/marjimveg1/decideM4/issues/10).
 
-Después, para así llegar a utilizar todas las herramientas vistas en esta asignatura realizamos la implementación de Travis CI, issue #9. Para sacarle el máximo partido a dicha funcionalidad hemos creado test unitarios del sistema, issue #12, los cuales podremos comprobar a través de Travis CI.
+Después, para así llegar a utilizar todas las herramientas vistas en esta asignatura realizamos la implementación de Travis CI, [issue #9](https://github.com/marjimveg1/decideM4/issues/9). Para sacarle el máximo partido a dicha funcionalidad hemos creado test unitarios del sistema, [issue #12](https://github.com/marjimveg1/decideM4/issues/12), los cuales podremos comprobar a través de Travis CI.
 
-También hemos realizado el despliegue en Heroku, issue #11, y por último hemos automatizado el despliegue en Heroku y release. 
+También hemos realizado el despliegue en Heroku, [issue #11](https://github.com/marjimveg1/decideM4/issues/11), y por último hemos automatizado el despliegue en Heroku y release. 
 
 
 ## 5.ENTORNO DE DESARROLLO
