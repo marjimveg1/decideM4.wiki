@@ -1,13 +1,17 @@
-## INFORMACIÓN DEL GRUPO
+## DECIDE-GANÍMEDES-VISUALIZACIÓN(2)
 ### Grupo: 1
 ### Id: 130
 ### Miembros:
-*  [Jiménez Vega María](https://github.com/marjimveg1): 5
 * [García Gallego Julia](https://github.com/julgargal): 5
+*  [Jiménez Vega María](https://github.com/marjimveg1): 5
 
 ### Enlace de interés:
 *  [Repositorio de código](https://github.com/marjimveg1/decideM4)
 *  [Sistema desplegado en Heroku](https://decidejulmar5.herokuapp.com/visualizer/sobreNosotros/)
+*  Url a opera: http://opera.eii.us.es/egc/public/grupo/ver/id/130
+
+
+***
 
 ## ÍNDICE
 **1.** RESUMEN
@@ -36,6 +40,8 @@
 
 **13.** CONCLUSIÓN Y TRABAJO FUTURO
 
+
+***
 
 ## 1.RESUMEN
 En este documento se van a exponer como hemos implementado el subsistema de visualización, todos los aspectos sobre los que ha trabajado el equipo, así como información básica necesaria y algún manual para ayudar a entenderlos.
