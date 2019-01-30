@@ -123,6 +123,14 @@ Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han ins
 
 
 ## 7. GESTIÓN DE LA DEPURACIÓN
+Debido a que en nuestro subsistema la mayoría del coódigo ha sido de interfaz, esta parte se ha ido depurando de manera que a la vez que se cambiaba en el IDE el código se recargaba la página y podían verse los resultados.
+
+Sin embargo, para el cálculo de las estadísticas hemos implementado un método en el que se calculan todos los datos necesarios. Esto en un principio estaba en el propio método que redirecciona al template, sin embargo, nos dimos cuenta que los métodos de calculo daban fallos y era complicado encontrar donde se producían dichos fallos. En este momento necesitamos la gestión de depuración.
+
+Creamos una issue #10 en la que se propuse crear un método en el que se calculasen los datos y el cual fuese llamado por el método de la vista, esto facilitaría la depuración del método.
+
+Además, en el archivo [tests.py](https://github.com/marjimveg1/decideM4/blob/master/decide/visualizer/tests.py) creamos distintos casos de pruebas, tanto positivos como negativos de manera que nos ayudaba a depurar el código.
+
 ## 8. GESTIÓN DEL CÓDIGO FUENTE
 [Enlace a la gestión de código](https://github.com/marjimveg1/decideM4/wiki/Gesti%C3%B3n-de-c%C3%B3digo)
 ## 9. GESTIÓN DE LA CONSTRUCCIÓN E INTREGRACIÓN CONTINUA
