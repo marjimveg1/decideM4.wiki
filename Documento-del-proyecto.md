@@ -136,6 +136,7 @@ Para gestionar la integración continua hemos implementado Travis CI, añadiendo
 ## 10. GESTIÓN DE LAS LIBERACIONES, DESPLIEGUE Y ENTREGAS
 
 ## 11.  MAPA DE HERRAMIENTAS
+![](https://github.com/marjimveg1/decideM4/blob/master/Despliegue%20imagenes/mapa%20de%20herramientas.JPG)
 * Framework --> [Django](https://www.djangoproject.com/)
 * IDE --> [PyCharm 2018.3](https://www.jetbrains.com/pycharm/)
 * Gestión de incidencias --> Github  (https://github.com/marjimveg1/decideM4/issues)
