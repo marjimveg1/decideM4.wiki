@@ -225,7 +225,7 @@ Una vez que el miembro del equipo ha dado el visto bueno se llevan los cambios a
 ### Paso9: Como se ha realizado otro push Travis vuelve a ejecutarse creando correctamente el build
 ![](https://github.com/marjimveg1/decideM4/blob/master/Despliegue%20imagenes/buil%201.JPG)
 
-### Paso10:
+### Paso10: Cerrar la issue
 Cerrar la issue y automaticamente en el table del proyecto se mueve a la columna **Done**
 
 ### Paso11: Crear realise
