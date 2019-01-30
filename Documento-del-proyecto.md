@@ -45,6 +45,27 @@ Nos encontramos ante un proyecto para la asignatura de Evolución y Gestión de 
 
 El sistema consta de varios [subsistemas](https://github.com/wadobo/decide/blob/master/doc/subsistemas.md) los cuales puedes ser desarrollados de forma aislada cada uno o integrándose.
 
+En primer lugar hay que:
+1. Realizar un fork del repositorio de decide (https://github.com/EGCETSII/decide) y clonarlo. 
+1.  Configurar el archivo "local_settings.py" donde se configura las rutas de las apps.
+2. Instalar dependencias. Estando en la carpeta raíz del proyecto ejecutar:
+
+	` pip3 install -r requirements.txt`
+
+3. Dentro del directorio decide para realizar las migraciones ejecutar (una de las dos opciones):
+
+   ` ./manage.py migrate`
+    `python3 manage.py migrate`
+4. Para crear super usuario ejecutar(uno de las dos opciones) e introducir los datos que nos piden:
+
+    `./manage.py createsuperuser`
+    `python3 manage.py createsuperuser`
+5. Por último ejecutamos el servidor:
+
+    `./manage.py runserver`
+    `python3 manage.py runserver`
+
+
 
 ## 3.DESCRIPCION DEL SISTEMA
 En este proyecto se va a implementar una interfaz de visualización de resultados única y original partiendo del proyecto base Decide de wadobo. Este proyecto es un gran reto debido a que contamos con menos de una semana para implementar las funcionalidades acordadas, además de implementar pruebas, automatizarlas, desplegar y automatizar dicho despliegue. 
@@ -119,24 +140,5 @@ Para gestionar la integración continua hemos implementado Travis CI, añadiendo
 
 ## 13. CONCLUSIÓN Y TRABAJO FUTURO
 
-En primer lugar hay que:
-1. Realizar un fork del repositorio de decide (https://github.com/EGCETSII/decide) y clonarlo. 
-1.  Configurar el archivo "local_settings.py" donde se configura las rutas de las apps.
-2. Instalar dependencias. Estando en la carpeta raíz del proyecto ejecutar:
-
-	` pip3 install -r requirements.txt`
-
-3. Dentro del directorio decide para realizar las migraciones ejecutar (una de las dos opciones):
-
-   ` ./manage.py migrate`
-    `python3 manage.py migrate`
-4. Para crear super usuario ejecutar(uno de las dos opciones) e introducir los datos que nos piden:
-
-    `./manage.py createsuperuser`
-    `python3 manage.py createsuperuser`
-5. Por último ejecutamos el servidor:
-
-    `./manage.py runserver`
-    `python3 manage.py runserver`
 
 
