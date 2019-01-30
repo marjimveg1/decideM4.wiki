@@ -77,6 +77,10 @@ Hemos decidido este subsistema porque para que una aplicación sea llamativa al 
     * Visualizar un resultado
     * Filtrar resultados
 ## 4. PLANIFICACIÓN DEL PROYECTO
+Para la planificación del proyecto hemos utilizado la issues donde se han decrito cada una de las tareas que hemos tenido que realizar. Además todos los commits relacionados con dichas issues se encuentran en la descripción de esta misma para que así pudiésemos ir viendo su evolución y revisándole el trabajo a la compañera para poder llegar a cerrar la issue por haber completado la tarea. 
+
+
+
 
 ## 5.ENTORNO DE DESARROLLO
 Como sistema operativo el equipo ha usado Ubuntu 18.04.1 LTS. En ella se han instalado las distintas herramientas necesarias:
